@@ -1,0 +1,17 @@
+{
+    "mars": {
+        "temperature": "−63°C",
+        "atmosphere": "Mostly carbon dioxide",
+        "gravity": "0.38 times Earth's gravity"
+    },
+    "venus": {
+        "temperature": "462°C",
+        "atmosphere": "Thick clouds of sulfuric acid",
+        "gravity": "0.91 times Earth's gravity"
+    },
+    "earth": {
+        "temperature": "15°C",
+        "atmosphere": "Nitrogen, Oxygen, Argon",
+        "gravity": "1.0 times Earth's gravity"
+    }
+}
